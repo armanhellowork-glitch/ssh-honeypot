@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database
+honeypot.db
+*.db
+
+# Logs
+logs/
+log/
+*.log
+
+# SSH private host key
+server.key
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+
+node_modules/
